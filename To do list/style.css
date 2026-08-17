@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f3;
+  padding: 60px;
+}
+.box {
+  max-width: 450px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+input {
+  padding: 10px;
+  width: 65%;
+}
+button {
+  padding: 10px 15px;
+}
+li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+.done {
+  text-decoration: line-through;
+}
